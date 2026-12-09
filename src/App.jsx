@@ -44,19 +44,7 @@ return respuesta.json()
     <main className="min-h-screen bg-[#08090B] text-white p-8">
       <Header perfil={perfil} />
       <Perfil perfil={perfil} />
-      <h1 className="text-4xl font-bold">
-        Hola, soy {perfil.nombre}
-      </h1>
-
-      <p className="text-gray-400 mt-4">
-        {perfil.profesion}
-      </p>
-
-      <img
-        src={perfil.fotografia}
-        alt={`Fotografía de ${perfil.nombre}`}
-        className="w-64 rounded-2xl mt-6"
-      />
+      
     </main>
   )
 }

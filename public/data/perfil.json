@@ -1,0 +1,18 @@
+
+{
+  "nombre": "Cristian Aponte",
+  "marca": "CRISTIAN.DEV",
+  "profesion": "Desarrollador Front-End en formación",
+  "ciudad": "Bogotá, Colombia",
+  "disponibilidad": "Disponible para proyectos",
+  "descripcion": "Me apasiona la tecnología y el desarrollo web. Estoy aprendiendo a construir experiencias digitales modernas, funcionales y adaptables a diferentes dispositivos.",
+  "tecnologias": [
+    "HTML",
+    "CSS",
+    "React"
+  ],
+  "fotografia": "/foto-cristian.png",
+  "linkedin": "https://www.linkedin.com/in/cristian-aponte-353197118",
+  "whatsapp": "573115420357",
+  "proyectos": "#"
+}
